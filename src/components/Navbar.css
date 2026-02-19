@@ -1,0 +1,42 @@
+/* Custom Background */
+.custom-navbar {
+    background: linear-gradient(90deg, #8e2de2, #dd894d);
+    padding: 12px 0;
+}
+
+/* Nav links */
+.nav-link {
+    color: white !important;
+    margin-left: 15px;
+    position: relative;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-link:hover {
+    color: #e6a4b4 !important;
+}
+
+/* Underline active link */
+.nav-link.active {
+    color: #ffd700 !important;
+}
+
+.nav-link.active::after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: #ffd700;
+    bottom: 0;
+    left: 0;
+}
+
+/* Toggler white icon */
+.navbar-toggler {
+    border-color: white;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1);
+}

@@ -1,0 +1,17 @@
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.app-wrapper {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+.position-relative:hover img {
+    transform: scale(1.1);
+}
+
+.position-relative:hover .position-absolute {
+    opacity: 1 !important;
+}
